@@ -1,0 +1,21 @@
+# Environment
+.env
+backend/.env
+
+# Rust
+backend/target/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+
+# SonarQube scanner output
+.scannerwork/
+
+# Database local file
+backend/helpdesk.db
+
+# OS / editor
+.DS_Store
+.vscode/
